@@ -1,5 +1,9 @@
 PA1 — Sorting benchmark (Game Algorithms)
 
+=== Git / Cursor 워크스페이스 ===
+- Git 저장소 루트는 **이 파일이 있는 폴더**(예: D:\Programming Assignment 1)입니다. Cursor·VS Code에서는 이 폴더만 엽니다.
+- 다른 프로젝트(예: gains_and_guide) 하위 폴더에서 `git init` / clone 하지 마세요. 과제 파일과 원격 `Programming-Assignment-1`은 이 루트에만 둡니다.
+
 === C++ 개발 환경 (Windows + Cursor/VS Code) ===
 
 1) MSYS2 설치: https://www.msys2.org/
