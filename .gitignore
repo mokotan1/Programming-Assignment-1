@@ -1,0 +1,7 @@
+build/
+sort_benchmark
+sort_benchmark.exe
+src/*.o
+*.o
+.vs/
+CMakeUserPresets.json
